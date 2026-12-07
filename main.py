@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Good news: I found the bug. Bad news: the bug was me. I dropped the production database while testing the backup, and the backup was a table in the same database. On the bright side, our uptime is now a perfect, uninterrupted zero."
+ENTRY = "Today I tested the backup, found the bug, and dropped the production database. The bug was me, the backup was a table in that same database, and our uptime is now a perfect, uninterrupted zero. Best reliability score we have ever had."
 
 outdir = os.environ.get("MAKEFUN_OUTPUT", "/output")
 try:
